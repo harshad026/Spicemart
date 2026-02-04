@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Register | SpiceMart India</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+
+<nav class="top-nav">
+  <a href="index.html">Home</a>
+  <a href="login.html">Login</a>
+</nav>
+
+<div class="auth-container">
+  <h2>Create Account</h2>
+  <p class="subtitle">Join SpiceMart India 🌶️</p>
+
+  <form action="register.php" method="POST">
+    <input type="text" name="name" placeholder="Full Name" required>
+
+    <input type="email" name="email" placeholder="Email Address" required>
+
+    <div class="password-box">
+      <input type="password" name="password" id="password" placeholder="Password" required>
+      <span onclick="togglePassword()">👁️</span>
+    </div>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <p class="switch">
+    Already have an account? <a href="login.html">Login</a>
+  </p>
+
+  <a href="index.html" class="back-home">← Back to Home</a>
+</div>
+
+<script>
+function togglePassword() {
+  const pass = document.getElementById("password");
+  pass.type = pass.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>
